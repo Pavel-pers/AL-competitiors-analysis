@@ -1,0 +1,12 @@
+.idea/
+input/
+output/
+data/
+cookies/
+logs/
+*.log
+*.db*
+.env
+proxy.conf
+*/docs/
+__pycache__/
